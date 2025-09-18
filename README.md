@@ -3,7 +3,7 @@
 ![image](https://github.com/user-attachments/assets/2df725a4-ec76-41d4-8ace-68f189cd79ab) 
 
 
-This project delves into building and exploring **Agentic AI** using Langraph, OpenAI, and Tavily (a fast internet search API provider). Through various tools and methodologies, the project aims to push the boundaries of AI autonomy, persistence, and usability in real-world scenarios.
+This project delves into building and exploring **Agentic AI** using Langraph, Groq, and Tavily (a fast internet search API provider). Through various tools and methodologies, the project aims to push the boundaries of AI autonomy, persistence, and usability in real-world scenarios.
     
 ---  
   
@@ -32,11 +32,11 @@ This project delves into building and exploring **Agentic AI** using Langraph, O
 
 To replicate or build upon this project, ensure the following are set up:
 
-- **API Keys**: Access to OpenAI and Tavily APIs.
+- **API Keys**: Access to Groq and Tavily APIs.
 - **Python Environment**: Version 3.8 or higher.
 - **Dependencies**: Install required libraries:
   ```bash
-  pip install langraph openai tavily
+  pip install -r requirements.txt
   ```
 
 ---
@@ -45,7 +45,7 @@ To replicate or build upon this project, ensure the following are set up:
 
 The project revolves around **Langraph**, a powerful tool for building, orchestrating, and visualizing AI agents. Key components include:
 
-- **OpenAI GPT Models**: For generating, reasoning, and decision-making.
+- **Groq LLM Models**: For generating, reasoning, and decision-making.
 - **Tavily API**: For fast and efficient internet search capabilities.
 - **Langraph Framework**: To manage the flow, memory, and tools for AI agents.
 - **Persistence**: Using storage solutions to save agent states and conversations.
@@ -63,13 +63,14 @@ cd ai-agents-langraph
 ### Step 2: Set Up Environment Variables
 Create a `.env` file with your API keys:
 ```
-OPENAI_API_KEY=your_openai_api_key
+GROQ_API_KEY=your_groq_api_key
 TAVILY_API_KEY=your_tavily_api_key
 ```
 
-### Step 3: Install Dependencies
+### Step 3: Install Dependencies and Run UI
 ```bash
 pip install -r requirements.txt
+streamlit run app.py
 ```
 
 ---
@@ -80,8 +81,8 @@ pip install -r requirements.txt
 Agents use Langraph to combine reasoning (Re) and acting (Act) in an iterative process to solve complex tasks.  
 Example:
 ```python
-from langraph import ReActAgent
-agent = ReActAgent(model="gpt-4")
+from langgraph import ReActAgent
+agent = ReActAgent(model="llama-3.3-70b-versatile")
 response = agent.run("Plan a 3-day trip to Tokyo.")
 ```
 

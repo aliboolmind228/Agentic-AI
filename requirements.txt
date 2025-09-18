@@ -1,0 +1,10 @@
+streamlit>=1.36
+python-dotenv>=1.0
+groq>=0.11
+langchain-groq>=0.1.6
+langgraph>=0.2.22
+langchain-core>=0.3
+langchain-community>=0.3
+tavily-python>=0.5
+langchain-tavily>=0.1.2
+
